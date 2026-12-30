@@ -1,0 +1,8 @@
+:HL["/portfolio-v2/_next/static/chunks/3d8c-4zp5eid6.css","style"]
+:HL["/portfolio-v2/_next/static/media/65341aea9fb91af5.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-v2/_next/static/media/ae8a6189deba2b59-s.p.29a202atpp3ye.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-v2/me-standing-shadow.webp","image"]
+:HL["/portfolio-v2/signature-en.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":[]},"h":131184,"c":"$Q2"}]]
+0:{"b":"EPwQqDL4rmDkRkvG6es37","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
